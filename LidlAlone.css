@@ -1,7 +1,7 @@
 .header {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: flex-start !important;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
   gap: 20px;
   padding: 12px 24px;
   background-color: #ffffff;
@@ -32,15 +32,14 @@ body {
 }
 
 .three-buttons {
-  position: fixed !important;
-  top: 18px !important;
-  right: 24px !important;
-  transform: none !important;
-  display: flex !important;
-  align-items: center !important;
-  gap: 28px !important;
-  margin: 0 !important;
-  z-index: 1000;
+  position: fixed;
+  top: 18px;
+  right: 24px;
+  transform: none;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 0;
 }
 
 .three-buttons img {
@@ -198,7 +197,7 @@ body {
   margin: 0 0 28px;
   text-align: center;
   font-size: 32px;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.2;
 }
 .products-track {
@@ -715,25 +714,6 @@ body {
   transform: rotate(-135deg);
 }
 
-.accordion-links {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding-top: 10px;
-}
-
-.accordion-links a {
-  color: #d6d8db;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.accordion-links a:hover {
-  color: #ffffff;
-  text-decoration: underline;
-}
-
-
 .app-badges {
   display: flex;
   justify-content: center;
@@ -779,7 +759,6 @@ body {
   width: auto;
   display: block;
 }
-
 
 .legal-links {
   display: flex;
